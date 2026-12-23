@@ -4,6 +4,9 @@
 - https://tinytapeout.com/chips/tt07/tt_um_rnunes2311_12bit_sar_adc
 - https://tinytapeout.com/chips/tt06/tt_um_TT06_SAR_wulffern
 
+### Repos
+- https://github.com/satvikgoel950/8BitSAR_SatvikGoel_eSim
+
 ### Tutorials
 - [Lecture 14: SAR ADC; Capacitive DAC switching schemes; Monotonic switching; Energy efficiency - YouTube](https://www.youtube.com/watch?v=3HoiV9AID10)
 - [SAR reference input: The CDAC - YouTube](https://www.youtube.com/watch?v=Ubw5bJUjXyc)
