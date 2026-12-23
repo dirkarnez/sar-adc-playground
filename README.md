@@ -6,6 +6,7 @@
 
 ### Repos
 - https://github.com/satvikgoel950/8BitSAR_SatvikGoel_eSim
+- https://github.com/VLSIDA/cocotbext-ams/tree/master/examples/sar_adc
 
 ### Tutorials
 - [Lecture 14: SAR ADC; Capacitive DAC switching schemes; Monotonic switching; Energy efficiency - YouTube](https://www.youtube.com/watch?v=3HoiV9AID10)
