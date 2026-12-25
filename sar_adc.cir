@@ -1,0 +1,19 @@
+'* Mixed-Signal Co-Sim: Analog SPICE + Verilated Verilog SAR RTL',
+'Vin ain 0 SIN(1.65 1.5 25k)',
+'Vclk clk 0 PULSE(0 3.3 500n 10n 10n 490n 1u)',
+'Vsmp smp 0 EXTERNAL',
+'Vdac vdac 0 EXTERNAL',
+'S1 ain sh smp 0 SW_MOD',
+'Chold sh 0 10p',
+'.model SW_MOD SW(Vt=1.65 Ron=10 Roff=1G)',
+'Bcomp comp 0 V = 1.65 * (1 + tanh(1000 * (V(sh) - V(vdac))))',
+'.save v(smp) v(clk) v(comp) v(sh) v(vdac)',
+'.tran 25n 30u',
+'.end'
+
+
+Bcomp Behavorial comparator
+
+ain Analog Input node 
+Vsmp sample
+S1 = Switch 
